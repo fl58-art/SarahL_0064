@@ -6,6 +6,6 @@
 
 🎓 I'm a graduate student in Electrical and Computer Engineering at Rice University.
 
-🔬 My current capstone research focuses on AI-powered 4D Flow MRI.
+
 
 ---
